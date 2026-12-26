@@ -1,0 +1,216 @@
+{
+  "verifiedAt": "2026-12-26",
+  "oewsVintage": "2023-05",
+  "fredBaselineMonth": "2026-11",
+  "fredSeries": {
+    "WPUSI012011": 382.338,
+    "WPU0811": 263.396,
+    "WPU133": 412.365,
+    "WPU1361": 364.073,
+    "WPU1148": 329.836,
+    "CES2000000003": 42.11
+  },
+  "nationalLaborIndex": 1,
+  "trades": [
+    {
+      "key": "kitchen",
+      "name": "Kitchen remodel",
+      "unit": "sq ft",
+      "defaultQty": 180,
+      "builderGradePerUnit": {
+        "materials": 85,
+        "labor": 70
+      },
+      "midRangePerUnit": {
+        "materials": 165,
+        "labor": 105
+      },
+      "highEndPerUnit": {
+        "materials": 330,
+        "labor": 160
+      },
+      "permitBaseUsd": 450,
+      "url": "https://housecostindex.com/kitchen-remodel-cost-calculator"
+    },
+    {
+      "key": "bath",
+      "name": "Bathroom remodel",
+      "unit": "sq ft",
+      "defaultQty": 60,
+      "builderGradePerUnit": {
+        "materials": 110,
+        "labor": 120
+      },
+      "midRangePerUnit": {
+        "materials": 210,
+        "labor": 190
+      },
+      "highEndPerUnit": {
+        "materials": 420,
+        "labor": 290
+      },
+      "permitBaseUsd": 300,
+      "url": "https://housecostindex.com/bathroom-remodel-cost-calculator"
+    },
+    {
+      "key": "roof",
+      "name": "Roof replacement",
+      "unit": "sq ft",
+      "defaultQty": 2000,
+      "builderGradePerUnit": {
+        "materials": 2.1,
+        "labor": 2.4
+      },
+      "midRangePerUnit": {
+        "materials": 2.9,
+        "labor": 3.1
+      },
+      "highEndPerUnit": {
+        "materials": 7.5,
+        "labor": 5.5
+      },
+      "permitBaseUsd": 250,
+      "url": "https://housecostindex.com/roof-replacement-cost-calculator"
+    },
+    {
+      "key": "fence",
+      "name": "Fence installation",
+      "unit": "lin ft",
+      "defaultQty": 150,
+      "builderGradePerUnit": {
+        "materials": 12,
+        "labor": 10
+      },
+      "midRangePerUnit": {
+        "materials": 22,
+        "labor": 16
+      },
+      "highEndPerUnit": {
+        "materials": 38,
+        "labor": 20
+      },
+      "permitBaseUsd": 120,
+      "url": "https://housecostindex.com/fence-cost-calculator"
+    },
+    {
+      "key": "concrete",
+      "name": "Concrete slab",
+      "unit": "sq ft",
+      "defaultQty": 600,
+      "builderGradePerUnit": {
+        "materials": 4.2,
+        "labor": 3.8
+      },
+      "midRangePerUnit": {
+        "materials": 5.5,
+        "labor": 5
+      },
+      "highEndPerUnit": {
+        "materials": 8,
+        "labor": 9
+      },
+      "permitBaseUsd": 150,
+      "url": "https://housecostindex.com/concrete-slab-cost-calculator"
+    },
+    {
+      "key": "hvac",
+      "name": "HVAC replacement",
+      "unit": "sq ft",
+      "defaultQty": 2000,
+      "builderGradePerUnit": {
+        "materials": 3.2,
+        "labor": 1.8
+      },
+      "midRangePerUnit": {
+        "materials": 4.4,
+        "labor": 2.3
+      },
+      "highEndPerUnit": {
+        "materials": 6.8,
+        "labor": 3
+      },
+      "permitBaseUsd": 280,
+      "url": "https://housecostindex.com/hvac-replacement-cost-calculator"
+    },
+    {
+      "key": "windows",
+      "name": "Window replacement",
+      "unit": "windows",
+      "defaultQty": 12,
+      "builderGradePerUnit": {
+        "materials": 380,
+        "labor": 220
+      },
+      "midRangePerUnit": {
+        "materials": 650,
+        "labor": 300
+      },
+      "highEndPerUnit": {
+        "materials": 1150,
+        "labor": 400
+      },
+      "permitBaseUsd": 200,
+      "url": "https://housecostindex.com/window-replacement-cost-calculator"
+    },
+    {
+      "key": "whole",
+      "name": "Whole-house remodel",
+      "unit": "sq ft",
+      "defaultQty": 1800,
+      "builderGradePerUnit": {
+        "materials": 38,
+        "labor": 32
+      },
+      "midRangePerUnit": {
+        "materials": 62,
+        "labor": 48
+      },
+      "highEndPerUnit": {
+        "materials": 120,
+        "labor": 80
+      },
+      "permitBaseUsd": 1200,
+      "url": "https://housecostindex.com/"
+    },
+    {
+      "key": "addition",
+      "name": "Home addition",
+      "unit": "sq ft",
+      "defaultQty": 400,
+      "builderGradePerUnit": {
+        "materials": 70,
+        "labor": 65
+      },
+      "midRangePerUnit": {
+        "materials": 110,
+        "labor": 100
+      },
+      "highEndPerUnit": {
+        "materials": 180,
+        "labor": 155
+      },
+      "permitBaseUsd": 950,
+      "url": "https://housecostindex.com/home-addition-cost-calculator"
+    },
+    {
+      "key": "garage",
+      "name": "Garage door replacement",
+      "unit": "doors",
+      "defaultQty": 1,
+      "builderGradePerUnit": {
+        "materials": 790,
+        "labor": 390
+      },
+      "midRangePerUnit": {
+        "materials": 1540,
+        "labor": 550
+      },
+      "highEndPerUnit": {
+        "materials": 3450,
+        "labor": 860
+      },
+      "permitBaseUsd": 80,
+      "url": "https://housecostindex.com/garage-door-replacement-cost-calculator"
+    }
+  ]
+}
